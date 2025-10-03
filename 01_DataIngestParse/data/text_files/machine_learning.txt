@@ -1,0 +1,12 @@
+Machine Learning Intro
+
+Machine Learning (ML) is a branch of artificial intelligence (AI) that focuses on building systems capable of learning and improving from experience without being explicitly programmed. Instead of relying on fixed rules, machine learning algorithms analyze patterns in data and use them to make predictions, classifications, or decisions.
+
+At its core, machine learning involves training models on datasets. During training, the model learns relationships between inputs (features) and outputs (labels or targets). Once trained, the model can apply this knowledge to new, unseen data. For example, ML is used in spam email detection, voice recognition, product recommendations, and medical diagnosis.
+
+Machine learning is typically divided into three main categories: supervised learning, where models learn from labeled data; unsupervised learning, where models discover hidden patterns in unlabeled data; and reinforcement learning, where agents learn through trial and error to maximize rewards.
+
+The growing availability of big data, combined with advances in computing power, has fueled rapid progress in ML applications. Popular tools and frameworks such as TensorFlow, PyTorch, and scikit-learn make it accessible to developers and researchers worldwide.
+
+In summary, machine learning is transforming industries by enabling systems that adapt, learn, and provide intelligent solutions across diverse fields.
+    
